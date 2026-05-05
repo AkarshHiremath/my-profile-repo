@@ -1,0 +1,14 @@
+# Learning Notes
+
+## Linux
+- Basic commands: ls, cd, mkdir
+
+## Git
+- git init
+- git add
+- git commit
+
+## Web Development
+- HTML basics
+- CSS styling
+- Intro to JavaScript

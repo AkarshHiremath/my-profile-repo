@@ -1,0 +1,8 @@
+# My Profile
+
+Name: Your Name  
+Location: Your City  
+Nationality: Your Country  
+Hobbies: Coding, Reading, Gaming  
+Favorite Movies: Example Movie  
+Favorite Books: Example Book  
